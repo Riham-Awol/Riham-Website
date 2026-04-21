@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Playfair Display for luxury headings */
+/* Add this if using Tailwind */
+@layer components {
+  .layoutId {
+    position: absolute;
+  }
+}
+
+body {
+  margin: 0;
+ 
+ 
+  background: #050505;
+  color: white;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@media print {
+  nav, footer, .no-print, .banner-container {
+    display: none !important;
+  }
+  body, html {
+    background: white !important;
+    color: black !important;
+  }
+}
